@@ -1,39 +1,117 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact – OpenClosed Solutions</title>
-  <meta name="description" content="OpenClosed Solutions Ltd. – software development and delivery consultancy.">
-  <link rel="icon" href="favicon.ico">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact – OpenClosed Solutions</title>
+    <meta name="description" content="Contact OpenClosed Solutions Ltd. to discuss your software development or delivery project.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
-  <nav>
-    <a class="brand" href="index.html">OpenClosed Solutions</a>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="contact.html" aria-current="page">Contact</a></li>
-      <li><a href="about.html">About</a></li>
-    </ul>
-  </nav>
+<header class="site-header">
+    <div class="container">
+        <nav>
+            <a class="brand" href="index.html"><span class="brand-mark">OC</span>OpenClosed Solutions</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="nav-cta" href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
 <main>
-  <h2>Contact</h2>
-  <p>Feel free to reach out to us with any questions or inquiries.</p>
-  <p>Our contact information is as follows:</p>
-  <ul>
-    <li>Email: <a href="mailto:info@ocsltd.com">info@ocsltd.com</a></li>
-    <li>Phone:</li>
-    <li>Address:</li>
-  </ul>
+    <section class="hero page-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="eyebrow">Contact</span>
+                <h1>Let’s <span class="highlight">talk</span></h1>
+                <p class="lead">
+                    Feel free to reach out with any questions or enquiries. Whether you have a fully formed project or
+                    just an idea, we’re happy to have an informal, no-obligation conversation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="card contact-card">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+                    <div>
+                        <small>Email us</small>
+                        <a href="mailto:info@openclosedsolutions.com">info@openclosedsolutions.com</a>
+                    </div>
+                </div>
+                <div class="card contact-card">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                    <div>
+                        <small>Response time</small>
+                        <strong>We aim to reply within one working day</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt">
+        <div class="container split">
+            <div>
+                <span class="eyebrow">Helpful to include</span>
+                <h2>Tell us a little about your project</h2>
+                <p>There’s no need for a formal brief, but a few details help us get the conversation off to a flying start:</p>
+                <ul class="checklist">
+                    <li>What you’re trying to achieve and why it matters</li>
+                    <li>Your current technology stack and team set-up</li>
+                    <li>Which services you’re interested in</li>
+                    <li>Any timelines or key milestones</li>
+                    <li>Your preferred way of working: project, contract or advisory</li>
+                </ul>
+                <div class="button-row">
+                    <a class="button" href="mailto:info@openclosedsolutions.com?subject=Project%20enquiry">Send an enquiry &rarr;</a>
+                </div>
+            </div>
+            <div class="principle">
+                <blockquote>Every great system starts with a conversation.</blockquote>
+                <cite>We’ll listen first, ask the right questions and give you honest advice, even if that means suggesting you don’t need us.</cite>
+            </div>
+        </div>
+    </section>
 </main>
 
-<footer>
-  <p>&copy; OpenClosed Solutions Ltd.</p>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="brand" href="index.html"><span class="brand-mark">OC</span>OpenClosed Solutions</a>
+                <p>Software development and delivery consultancy. Building maintainable, well-tested software that’s ready for whatever comes next.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get in touch</h4>
+                <ul>
+                    <li><a href="mailto:info@openclosedsolutions.com">info@openclosedsolutions.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; OpenClosed Solutions Ltd. All rights reserved.</p>
+        </div>
+    </div>
 </footer>
 </body>
 </html>
